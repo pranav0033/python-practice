@@ -1,0 +1,11 @@
+num3 = float(input("Enter Dvidend Number: "))
+num4 = float(input("Enter Divisor Number: "))
+
+division_result = num3 / num4
+num5 = float(input("Enter the Number: "))
+num6 = float(input("Enter the Number: "))
+
+multiplication_result = num5 *num6
+print(f"Division: {num3} / {num4}  = {division_result}")
+print(f"Multiplication: {num5} * {num6} = {multiplication_result}")
+
